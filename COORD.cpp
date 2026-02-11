@@ -13,7 +13,7 @@ struct Ciudad {
 };
 
 void imprimirResumen(struct Ciudad c) {
-    printf("Ciudad %s ubicacion %.2f, %.2f\n",
+    printf("ciudad %s ubicacion %.2f,%.2f.\n",
         c.nombre,
         c.posicion.latitud,
         c.posicion.longitud);
@@ -26,7 +26,7 @@ int main() {
   
     strcpy_s(ciudad1.nombre, "Culiacan");
     ciudad1.posicion.latitud = 24.82;
-    ciudad1.posicion.longitud = -107.;
+    ciudad1.posicion.longitud = -107.0f;
 
    
     imprimirResumen(ciudad1);
